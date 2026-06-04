@@ -1,0 +1,17 @@
+body {
+  background-color: #f5f5f5;
+}
+
+.todo-card {
+  max-width: 800px;
+  margin: auto;
+  border-radius: 12px;
+}
+
+.list-group-item {
+  transition: 0.3s;
+}
+
+.list-group-item:hover {
+  transform: scale(1.02);
+}
